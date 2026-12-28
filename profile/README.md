@@ -40,4 +40,4 @@ Questions about the platform, partnerships, or licensing — reach us via [GitHu
 
 ---
 
-<sub>© 2026 SocionAI / DAMCO Group. All rights reserved.</sub>
+<sub>© 2026 SocionAI All rights reserved.</sub>
